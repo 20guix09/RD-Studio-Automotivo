@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 54">
+  <defs><linearGradient id="ink" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".58" stop-color="#f5f8fc"/><stop offset="1" stop-color="#c5d1de"/></linearGradient></defs>
+  <g transform="matrix(1 0 -.19 1 11 .8)">
+    <path fill="url(#ink)" d="M0 1H35C46 1 52 8 52 18C52 25 49 30 41 34L46 40H75C82 40 87 34 87 27C87 19 82 14 74 14H69V34H55V1H76C91 1 101 12 101 26C101 41 91 52 76 52H38L25 35H0V23H33C39 23 40 14 33 14H14V19H0Z"/>
+    <path fill="#118dff" d="M0 39H14V52H0Z"/>
+  </g>
+</svg>
